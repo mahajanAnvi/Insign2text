@@ -1,0 +1,8 @@
+opencv-python
+opencv-contrib-python
+cvzone
+numpy
+tensorflow
+Pillow
+
+
